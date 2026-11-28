@@ -1,0 +1,4 @@
+upstream: https://github.com/eggplants/deepl-cli
+commit: c006528450db6acf5d1c95a8e7cf28b37742aa33
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
